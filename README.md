@@ -53,7 +53,7 @@ Agri_Food_Supply_Chain_Using_Blockchain/
 
 ## Setup Instructions  
 1. Clone this repository.  
-   git clone https://github.com/your-username/Agri_Food_Supply_Chain_Using_Blockchain.git
+   git clone https://github.com/chaitanyathakor45/Agri_Food_Supply_Chain_Using_Blockchain.git
    cd Agri_Food_Supply_Chain_Using_Blockchain
    
 2. Import the project into an IDE (Eclipse/IntelliJ).
